@@ -1,0 +1,8 @@
+{
+  "name": "TestingAPP",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular",
+  "id": "23cff755"
+}
